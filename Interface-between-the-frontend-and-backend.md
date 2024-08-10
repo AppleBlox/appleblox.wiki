@@ -86,10 +86,12 @@ Hello world
 
 All responses follow this pattern:
 
+```
 {
    type: "response",
    code: <any number code, ex: 404 or 200>,
    message: "<the response message, ex: Action successful>",
    UUID: "<optional uuid to let the sender know, from which request this response comes from>"
 }
+```
 
